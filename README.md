@@ -5,7 +5,7 @@
 ## 자료와 작성 위치
 |위치|용도|
 |--|--|
-|guides/commit-policy.md|커밋 메세지 정책 정리|
-|guides/customer-request.md|고객 요구사항 정리|
+|guides/커밋메시지_정책.md|커밋 메시지 정책 정리|
+|guides/고객_요청사항.md|고객 요구사항 정리|
 |docs/README.md|docs 폴더 문서 안내|
 |docs/01_requirements/|요구사항 명세서와 기능명세서|

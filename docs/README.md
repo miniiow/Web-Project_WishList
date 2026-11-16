@@ -11,13 +11,13 @@
 ## 01_requirements 문서
 |파일|내용|관련 이슈|
 |--|--|--|
-|requirements-list.md|기능·비기능 요구사항 ID와 이름 목록|#4|
-|functional-requirements.md|기능 요구사항 상세|#5|
-|nonfunctional-requirements.md|데이터, 보안, 사용성, 시스템환경 요구사항 상세|#6|
-|feature-spec.md|기능을 동작 단위로 나눈 기능명세서(F-01~F-20)|#7|
+|요구사항_목록.md|기능·비기능 요구사항 ID와 이름 목록|#4|
+|요구사항명세_기능.md|기능 요구사항 상세|#5|
+|요구사항명세_비기능.md|데이터, 보안, 사용성, 시스템환경 요구사항 상세|#6|
+|기능명세서.md|기능을 동작 단위로 나눈 기능명세서(F-01~F-20)|#7|
 
 ## 읽는 순서
-고객 요청(guides/customer-request.md) → requirements-list.md → functional-requirements.md, nonfunctional-requirements.md → feature-spec.md
+고객 요청(guides/고객_요청사항.md) → 요구사항_목록.md → 요구사항명세_기능.md, 요구사항명세_비기능.md → 기능명세서.md
 
 ## ID 체계
 |문서|ID 형식|
